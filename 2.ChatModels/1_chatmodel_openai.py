@@ -11,5 +11,5 @@ model = ChatGroq(
 
 result= model.invoke("what is the capital of india ")
 
-print(result.content)
+print(result)
 
