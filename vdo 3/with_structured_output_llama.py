@@ -1,7 +1,7 @@
-from dotenv import load_dotenv
+from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
 from typing import Optional, Literal
 from pydantic import BaseModel, Field
-from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
+from dotenv import load_dotenv
 
 load_dotenv()
 
